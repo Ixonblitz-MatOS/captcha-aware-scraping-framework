@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "attempts": 2,
+  "records": [
+    {
+      "title": "page_processed",
+      "source": "http://127.0.0.1:8000"
+    }
+  ],
+  "challenge_events": [
+    "Challenge detected: recaptcha",
+    "Challenge solved; resuming workflow"
+  ],
+  "error": null
+}
